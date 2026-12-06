@@ -11,6 +11,7 @@ class LearningSession extends Model
     protected $fillable = [
         'student_id', 'user_id', 'started_at',
         'ended_at', 'status', 'general_notes',
+        'access_token_hash', 'expires_at', 'access_enabled',
     ];
 
     protected function casts(): array
@@ -18,6 +19,8 @@ class LearningSession extends Model
         return [
             'started_at' => 'datetime',
             'ended_at' => 'datetime',
+            'expires_at' => 'datetime',
+            'access_enabled' => 'boolean',
         ];
     }
 
