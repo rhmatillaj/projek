@@ -1,14 +1,44 @@
-
 <?php
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\LearningSessionController;
 
-Route::get('/', function () {
-    return view('welcome');
+// ========================================
+// PREVIEW HALAMAN GURU
+// ========================================
+
+Route::prefix('teacher')->group(function () {
+
+    Route::get('/dashboard', function () {
+        return view('teacher.dashboard');
+    })->name('teacher.dashboard');
+
+    Route::get('/students', function () {
+        return view('teacher.students');
+    })->name('teacher.students');
+
+    Route::get('/materials', function () {
+        return view('teacher.materials');
+    })->name('teacher.materials');
+
+    Route::get('/games', function () {
+        return view('teacher.games');
+    })->name('teacher.games');
+
+    Route::get('/sessions', function () {
+        return view('teacher.sessions');
+    })->name('teacher.sessions');
+
+    Route::get('/profile', function () {
+        return view('teacher.profile');
+    })->name('teacher.profile');
+
 });
 
-// Route khusus guru yang sudah login
+// ========================================
+// BACKEND SESI BELAJAR
+// ========================================
+
 Route::middleware(['auth'])->group(function () {
     Route::post('/teacher/sessions', [
         LearningSessionController::class,
@@ -16,7 +46,10 @@ Route::middleware(['auth'])->group(function () {
     ])->name('teacher.sessions.store');
 });
 
-// Route siswa tanpa login, tetapi wajib memiliki token valid
+// ========================================
+// AKSES SISWA DENGAN TOKEN
+// ========================================
+
 Route::get('/student/play/{token}', [
     LearningSessionController::class,
     'play'
