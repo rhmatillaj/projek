@@ -41,4 +41,14 @@ Route::post('/student/access-code', [LearningSessionController::class, 'playByCo
     ->middleware('throttle:5,1')
     ->name('student.access-code');
 
+Route::get('/dashboard', function () {
+    $user = auth()->user();
+
+    return match ($user->role) {
+        'admin' => redirect()->route('admin.dashboard'),
+        'teacher' => redirect()->route('teacher.dashboard'),
+        default => abort(403),
+    };
+})->middleware('auth')->name('dashboard');
+
 require __DIR__.'/auth.php';
