@@ -5,6 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\HasManyThrough;
 
 class LearningSession extends Model
 {
@@ -44,5 +45,17 @@ class LearningSession extends Model
     public function sessionGames(): HasMany
     {
         return $this->hasMany(SessionGame::class, 'session_id');
+    }
+
+    public function learningResults(): HasManyThrough
+    {
+        return $this->hasManyThrough(
+            LearningResult::class,
+            SessionGame::class,
+            'session_id',
+            'session_game_id',
+            'id',
+            'id'
+        );
     }
 }
