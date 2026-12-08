@@ -6,6 +6,29 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Nunito Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-brand: #438B68;
+    --color-brand-light: #E9F5EF;
+    --color-admin: #4778B8;
+    --color-admin-light: #EAF1FC;
+
+    --color-background: #F5F6F8;
+    --color-surface: #FFFFFF;
+    --color-text: #273444;
+    --color-muted: #7B8794;
+
+    --radius-card: 1rem;
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+        background-color: var(--color-background);
+        color: var(--color-text);
+    }
+
+    button, a {
+        transition: all 0.2s ease;
+    }
 }
