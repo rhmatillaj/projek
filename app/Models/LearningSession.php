@@ -9,9 +9,16 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 class LearningSession extends Model
 {
     protected $fillable = [
-        'student_id', 'user_id', 'started_at',
-        'ended_at', 'status', 'general_notes',
-        'access_token_hash', 'expires_at', 'access_enabled',
+        'student_id',
+        'user_id',
+        'started_at',
+        'ended_at',
+        'status',
+        'general_notes',
+        'access_token_hash',
+        'expires_at',
+        'access_enabled',
+        'access_code_hash',
     ];
 
     protected function casts(): array
