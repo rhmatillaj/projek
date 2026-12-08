@@ -1,0 +1,294 @@
+/* =================================
+   TEMANBELAJAR - GAME KENALI BENDA
+================================= */
+
+.kb-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    background: #f2f7ff;
+    color: #334155;
+    font-family: Arial, sans-serif;
+}
+
+.kb-container {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.kb-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.kb-back {
+    color: #52647d;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.kb-brand {
+    color: #5576b9;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.kb-progress {
+    padding: 10px 16px;
+    background: #fff;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+/* MAIN CARD */
+
+.kb-card {
+    padding: 32px;
+    background: white;
+    border-radius: 28px;
+    box-shadow: 0 8px 30px rgba(50, 80, 120, .08);
+    text-align: center;
+}
+
+.kb-tag {
+    color: #6486c8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.kb-card h1 {
+    margin: 10px 0;
+    color: #38558a;
+    font-size: clamp(28px, 5vw, 38px);
+}
+
+.kb-subtitle {
+    color: #718096;
+}
+
+/* INSTRUCTION */
+
+.kb-instruction {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 28px 0;
+    padding: 18px;
+    border-radius: 18px;
+    background: #eef5ff;
+    text-align: left;
+}
+
+.kb-instruction-icon {
+    font-size: 36px;
+}
+
+.kb-instruction strong {
+    font-size: 20px;
+}
+
+.kb-instruction p {
+    margin: 5px 0 0;
+    color: #718096;
+}
+
+.kb-audio {
+    margin-left: auto;
+    min-width: 48px;
+    min-height: 48px;
+    border: 0;
+    border-radius: 14px;
+    background: #d9e8ff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* TARGET */
+
+.kb-question {
+    margin: 24px 0;
+}
+
+.kb-question-label {
+    color: #8492a6;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.kb-target {
+    margin: 12px auto;
+    font-size: 100px;
+}
+
+.kb-target-name {
+    color: #38558a;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+/* ANSWER OPTIONS */
+
+.kb-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 28px 0;
+}
+
+.kb-option {
+    min-height: 145px;
+    padding: 16px 8px;
+    border: 3px solid #e3eaf5;
+    border-radius: 20px;
+    background: #fff;
+    color: #40516b;
+    cursor: pointer;
+    transition: border-color .15s, background .15s;
+}
+
+.kb-option:hover,
+.kb-option:focus-visible {
+    border-color: #8ba9e4;
+    background: #f5f8ff;
+    outline: 3px solid #dce8ff;
+}
+
+.kb-option:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.kb-option-emoji {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 54px;
+}
+
+.kb-option-name {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.kb-option.correct {
+    border-color: #75bd91;
+    background: #effaf2;
+}
+
+.kb-option.incorrect {
+    border-color: #e7b7a8;
+    background: #fff5f1;
+}
+
+/* FEEDBACK */
+
+.kb-feedback {
+    min-height: 28px;
+    margin: 18px 0;
+    color: #536985;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.kb-feedback.success {
+    color: #348455;
+}
+
+.kb-feedback.retry {
+    color: #9a6848;
+}
+
+/* BUTTONS */
+
+.kb-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.kb-actions button {
+    min-height: 52px;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.kb-secondary {
+    background: #edf2f8;
+    color: #52647d;
+}
+
+.kb-primary {
+    background: #6689ca;
+    color: white;
+}
+
+.kb-primary:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+/* FOOTER */
+
+.kb-footer {
+    padding: 22px 8px;
+    color: #718096;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .kb-card {
+        padding: 22px 14px;
+    }
+
+    .kb-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .kb-option {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        min-height: 90px;
+    }
+
+    .kb-option-emoji {
+        margin: 0;
+    }
+
+    .kb-option-name {
+        min-width: 90px;
+        text-align: left;
+    }
+
+    .kb-target {
+        font-size: 82px;
+    }
+
+    .kb-instruction strong {
+        font-size: 17px;
+    }
+}
+
+/* REDUCE MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .kb-option {
+        transition: none;
+    }
+}

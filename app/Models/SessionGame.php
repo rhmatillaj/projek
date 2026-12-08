@@ -9,8 +9,12 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 class SessionGame extends Model
 {
     protected $fillable = [
-        'session_id', 'game_id', 'sequence',
-        'status', 'started_at', 'ended_at',
+        'session_id',
+        'game_id',
+        'sequence',
+        'status',
+        'started_at',
+        'ended_at',
     ];
 
     protected function casts(): array
@@ -24,7 +28,10 @@ class SessionGame extends Model
 
     public function learningSession(): BelongsTo
     {
-        return $this->belongsTo(LearningSession::class, 'session_id');
+        return $this->belongsTo(
+            LearningSession::class,
+            'session_id'
+        );
     }
 
     public function game(): BelongsTo

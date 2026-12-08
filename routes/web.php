@@ -1,4 +1,3 @@
-
 <?php
 
 use Illuminate\Support\Facades\Route;
@@ -7,6 +6,11 @@ use App\Http\Controllers\LearningSessionController;
 Route::get('/', function () {
     return view('welcome');
 });
+
+// Route demo game Kenali Benda
+Route::get('/games/kenali-benda', function () {
+    return view('games.kenali-benda');
+})->name('games.kenali-benda');
 
 // Route khusus guru yang sudah login
 Route::middleware(['auth'])->group(function () {
