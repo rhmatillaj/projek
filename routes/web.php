@@ -1,7 +1,17 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\LearningSessionController;
+use App\Http\Controllers\StudentController;
+use App\Http\Controllers\GameController;
+use App\Http\Controllers\MaterialController;
+use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\LearningResultController;
+use App\Http\Controllers\ReportController;
+use App\Http\Controllers\StudentGameController;
+use App\Http\Controllers\ActivityLogController;
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\MaterialOptionController;
 
 // ========================================
 // PREVIEW HALAMAN GURU
