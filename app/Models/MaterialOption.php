@@ -9,8 +9,12 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 class MaterialOption extends Model
 {
     protected $fillable = [
-        'material_id', 'label', 'image_path',
-        'audio_path', 'is_target', 'sequence',
+        'material_id',
+        'label',
+        'image_path',
+        'audio_path',
+        'is_target',
+        'sequence',
     ];
 
     protected function casts(): array
