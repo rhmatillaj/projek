@@ -292,3 +292,410 @@
         transition: none;
     }
 }
+
+
+/* =================================
+   GAME MENGENAL WARNA
+================================= */
+
+.mw-target {
+    width: 130px;
+    height: 130px;
+    margin: 16px auto;
+    border: 5px solid #e8edf5;
+    border-radius: 28px;
+    background: #EF4444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+}
+
+.mw-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 28px 0;
+}
+
+.mw-option {
+    min-height: 145px;
+    padding: 16px 8px;
+    border: 3px solid #e3eaf5;
+    border-radius: 20px;
+    background: white;
+    color: #40516b;
+    cursor: pointer;
+    transition: border-color .15s, background .15s;
+}
+
+.mw-option:hover,
+.mw-option:focus-visible {
+    border-color: #8ba9e4;
+    background: #f5f8ff;
+    outline: 3px solid #dce8ff;
+}
+
+.mw-option:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.mw-color-circle {
+    display: block;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 12px;
+    border: 2px solid rgba(0, 0, 0, .08);
+    border-radius: 50%;
+}
+
+.mw-option-name {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.mw-option.correct {
+    border-color: #75bd91;
+    background: #effaf2;
+}
+
+.mw-option.incorrect {
+    border-color: #e7b7a8;
+    background: #fff5f1;
+}
+
+@media (max-width: 600px) {
+    .mw-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .mw-option {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        min-height: 90px;
+    }
+
+    .mw-color-circle {
+        flex-shrink: 0;
+        width: 55px;
+        height: 55px;
+        margin: 0;
+    }
+
+    .mw-option-name {
+        min-width: 90px;
+        text-align: left;
+    }
+
+    .mw-target {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mw-option {
+        transition: none;
+    }
+}
+
+
+/* =================================
+   GAME RUTINITAS SEHARI-HARI
+================================= */
+
+.rs-target {
+    min-height: 130px;
+    margin: 16px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+}
+
+.rs-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 28px 0;
+}
+
+.rs-option {
+    min-height: 145px;
+    padding: 16px 8px;
+    border: 3px solid #e3eaf5;
+    border-radius: 20px;
+    background: white;
+    color: #40516b;
+    cursor: pointer;
+    transition: border-color .15s, background .15s;
+}
+
+.rs-option:hover,
+.rs-option:focus-visible {
+    border-color: #8ba9e4;
+    background: #f5f8ff;
+    outline: 3px solid #dce8ff;
+}
+
+.rs-option:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.rs-option-emoji {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 54px;
+}
+
+.rs-option-name {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.rs-option.correct {
+    border-color: #75bd91;
+    background: #effaf2;
+}
+
+.rs-option.incorrect {
+    border-color: #e7b7a8;
+    background: #fff5f1;
+}
+
+@media (max-width: 600px) {
+    .rs-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .rs-option {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        min-height: 90px;
+    }
+
+    .rs-option-emoji {
+        margin: 0;
+    }
+
+    .rs-option-name {
+        min-width: 120px;
+        text-align: left;
+    }
+
+    .rs-target {
+        font-size: 82px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rs-option {
+        transition: none;
+    }
+}
+
+
+/* =================================
+   GAME COCOKKAN GAMBAR
+================================= */
+
+.cg-target {
+    min-height: 150px;
+    margin: 16px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 110px;
+}
+
+.cg-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 28px 0;
+}
+
+.cg-option {
+    min-height: 145px;
+    padding: 16px 8px;
+    border: 3px solid #e3eaf5;
+    border-radius: 20px;
+    background: white;
+    color: #40516b;
+    cursor: pointer;
+    transition: border-color .15s, background .15s;
+}
+
+.cg-option:hover,
+.cg-option:focus-visible {
+    border-color: #8ba9e4;
+    background: #f5f8ff;
+    outline: 3px solid #dce8ff;
+}
+
+.cg-option:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.cg-option-emoji {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 54px;
+}
+
+.cg-option-name {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.cg-option.correct {
+    border-color: #75bd91;
+    background: #effaf2;
+}
+
+.cg-option.incorrect {
+    border-color: #e7b7a8;
+    background: #fff5f1;
+}
+
+@media (max-width: 600px) {
+    .cg-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .cg-option {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        min-height: 90px;
+    }
+
+    .cg-option-emoji {
+        margin: 0;
+    }
+
+    .cg-option-name {
+        min-width: 100px;
+        text-align: left;
+    }
+
+    .cg-target {
+        font-size: 85px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cg-option {
+        transition: none;
+    }
+}
+
+
+/* =================================
+   GAME AYO DUDUK
+================================= */
+
+.ad-target {
+    min-height: 130px;
+    margin: 16px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+}
+
+.ad-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 28px 0;
+}
+
+.ad-option {
+    min-height: 145px;
+    padding: 16px 8px;
+    border: 3px solid #e3eaf5;
+    border-radius: 20px;
+    background: white;
+    color: #40516b;
+    cursor: pointer;
+    transition: border-color .15s, background .15s;
+}
+
+.ad-option:hover,
+.ad-option:focus-visible {
+    border-color: #8ba9e4;
+    background: #f5f8ff;
+    outline: 3px solid #dce8ff;
+}
+
+.ad-option:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.ad-option-emoji {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 54px;
+}
+
+.ad-option-name {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.ad-option.correct {
+    border-color: #75bd91;
+    background: #effaf2;
+}
+
+.ad-option.incorrect {
+    border-color: #e7b7a8;
+    background: #fff5f1;
+}
+
+@media (max-width: 600px) {
+    .ad-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .ad-option {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        min-height: 90px;
+    }
+
+    .ad-option-emoji {
+        margin: 0;
+    }
+
+    .ad-option-name {
+        min-width: 120px;
+        text-align: left;
+    }
+
+    .ad-target {
+        font-size: 82px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ad-option {
+        transition: none;
+    }
+}
