@@ -56,12 +56,24 @@
 
     </nav>
 
-    <div class="p-4 border-t border-gray-100">
+    <div class="p-4 border-t border-gray-100 space-y-2">
+
         <a href="/admin/profile"
            class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-admin-light hover:text-admin">
             <span>⚙️</span>
             Profil Admin
         </a>
+
+        <form method="POST" action="{{ route('logout') }}">
+            @csrf
+
+            <button type="submit"
+                class="flex w-full items-center gap-3 px-4 py-3 rounded-xl text-red-600 hover:bg-red-50 transition">
+                <span>🚪</span>
+                Keluar
+            </button>
+        </form>
+
     </div>
 
 </aside>

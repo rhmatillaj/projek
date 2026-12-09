@@ -54,13 +54,27 @@
         </a>
     </nav>
 
-    <div class="p-4 border-t border-gray-100">
+    <div class="p-4 border-t border-gray-100 space-y-3">
+
         <div class="bg-brand-light rounded-2xl p-4">
             <p class="text-sm font-bold text-brand">Semangat Mengajar! 💚</p>
             <p class="text-xs text-gray-600 mt-1">
                 Setiap langkah kecil adalah kemajuan.
             </p>
         </div>
+
+        <form method="POST" action="{{ route('logout') }}">
+            @csrf
+
+            <button
+                type="submit"
+                class="flex w-full items-center gap-3 px-4 py-3 rounded-xl text-red-600 hover:bg-red-50 transition"
+            >
+                <span class="text-xl">🚪</span>
+                <span class="text-sm font-medium">Keluar</span>
+            </button>
+        </form>
+
     </div>
 
 </aside>
