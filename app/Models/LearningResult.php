@@ -8,14 +8,20 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 class LearningResult extends Model
 {
     protected $fillable = [
-        'session_game_id', 'material_id',
-        'selected_option_id', 'response',
-        'assistance_level', 'notes', 'recorded_at',
+        'session_game_id',
+        'material_id',
+        'selected_option_id',
+        'response',
+        'assistance_level',
+        'notes',
+        'recorded_at',
     ];
 
     protected function casts(): array
     {
-        return ['recorded_at' => 'datetime'];
+        return [
+            'recorded_at' => 'datetime',
+        ];
     }
 
     public function sessionGame(): BelongsTo
