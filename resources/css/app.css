@@ -1,3 +1,34 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Nunito Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-brand: #438B68;
+    --color-brand-light: #E9F5EF;
+    --color-admin: #4778B8;
+    --color-admin-light: #EAF1FC;
+
+    --color-background: #F5F6F8;
+    --color-surface: #FFFFFF;
+    --color-text: #273444;
+    --color-muted: #7B8794;
+
+    --radius-card: 1rem;
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+        background-color: var(--color-background);
+        color: var(--color-text);
+    }
+
+    button, a {
+        transition: all 0.2s ease;
+    }
+}
